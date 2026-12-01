@@ -1,0 +1,29 @@
+{
+  "RFF_components": 1024,
+  "SGDOneClassSVM_settings": {
+    "average": false,
+    "fit_intercept": true,
+    "learning_rate": "optimal",
+    "random_state": 42,
+    "shuffle": false
+  },
+  "algorithm": "Approximate RBFSampler + SGDOneClassSVM (not exact conventional kernel OCSVM)",
+  "gamma": 0.01282051282051282,
+  "gamma_multiplier_from_production": 0.5,
+  "nu": 0.01,
+  "prediction_rule": "anomaly score > threshold",
+  "production_gamma": 0.02564102564102564,
+  "random_seed": 42,
+  "sampling": false,
+  "scoring_batch_size": 20000,
+  "split_rows": {
+    "test": 23005957,
+    "train": 769553,
+    "validation": 23001190
+  },
+  "target_validation_fpr": 0.01,
+  "training_batch_size": 10000,
+  "training_method": "incremental partial_fit on all benign training records",
+  "training_order": "train.parquet row order",
+  "validation_threshold": "numpy.quantile of all benign validation anomaly scores at 0.99"
+}

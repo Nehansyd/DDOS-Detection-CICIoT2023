@@ -1,0 +1,18 @@
+# Local data, models, and generated artifacts
+.DS_Store
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+dataset/
+models/
+*.parquet
+*.joblib
+*.npy
+*.f32
+*.bin

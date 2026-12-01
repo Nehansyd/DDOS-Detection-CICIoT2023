@@ -1,0 +1,22 @@
+{
+    "pytorch_available": false,
+    "pytorch_version": null,
+    "shap_version": "0.48.0",
+    "sklearn_version": "1.6.1",
+    "checks_passed": 6,
+    "checks_failed": 1,
+    "rff_weights_shape": [
+        39,
+        1024
+    ],
+    "rff_offsets_shape": [
+        1024
+    ],
+    "ocsvm_coefficients_shape": [
+        1024
+    ],
+    "ready_for_differentiable_shap_validation": false,
+    "explanation_features": 39,
+    "planned_explanation_records": 23001190,
+    "random_explanation_sampling": false
+}

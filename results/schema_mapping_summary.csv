@@ -1,0 +1,12 @@
+Metric,Value
+CSV files found,309
+Files schema-checked,309
+Files passing schema and order verification,309
+Files requiring attention or with errors,0
+Reference feature count,39
+Distinct feature names found,39
+Features with preliminary mappings,39
+Features needing investigation,0
+Total rows processed,46776700
+Unique-value method,Exact distinct values; no cap or sampling
+Chunk size,100000

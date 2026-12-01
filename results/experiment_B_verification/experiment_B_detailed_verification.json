@@ -1,0 +1,38 @@
+{
+    "Experiment": "Experiment B",
+    "Expected_Records": 46776700,
+    "Output_Records": 46776700,
+    "Split_Record_Counts": {
+        "train": 769553,
+        "validation": 23001190,
+        "test": 23005957
+    },
+    "Benign_Ratios_Percent": {
+        "train": 70.07460450868747,
+        "validation": 14.9126153829343,
+        "test": 15.012780108378232
+    },
+    "Attack_Ratios_Percent": {
+        "train": 0.0,
+        "validation": 49.99598607739145,
+        "test": 50.00401392260855
+    },
+    "Attack_Category_Count": 33,
+    "Source_File_Count": 309,
+    "Checks": {
+        "All_Records_Preserved": true,
+        "Training_Contains_Only_Benign": true,
+        "All_33_Attack_Categories_Found": true,
+        "All_309_Source_Files_Found": true,
+        "All_Splits_Non_Empty": true,
+        "Benign_train_within_0.25_percentage_points": true,
+        "Benign_validation_within_0.25_percentage_points": true,
+        "Benign_test_within_0.25_percentage_points": true,
+        "Attack_train_within_0.25_percentage_points": true,
+        "Attack_validation_within_0.25_percentage_points": true,
+        "Attack_test_within_0.25_percentage_points": true,
+        "Source_Audit_Contains_All_Sources": true
+    },
+    "All_Checks_Passed": true,
+    "Note": "Source-file overlap is intentional in Experiment B. This script checks counts and distributions, not row-by-row content identity."
+}

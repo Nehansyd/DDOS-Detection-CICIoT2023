@@ -1,0 +1,13 @@
+Model,Actual,Predicted,Count
+Isolation Forest,Benign,Benign,163254
+Isolation Forest,Benign,Attack,1615
+Isolation Forest,Attack,Benign,2050911
+Isolation Forest,Attack,Attack,20790177
+HNSW-based Approximate LOF,Benign,Benign,163290
+HNSW-based Approximate LOF,Benign,Attack,1579
+HNSW-based Approximate LOF,Attack,Benign,583927
+HNSW-based Approximate LOF,Attack,Attack,22257161
+RFF + SGD Approximate OCSVM,Benign,Benign,163288
+RFF + SGD Approximate OCSVM,Benign,Attack,1581
+RFF + SGD Approximate OCSVM,Attack,Benign,514130
+RFF + SGD Approximate OCSVM,Attack,Attack,22326958

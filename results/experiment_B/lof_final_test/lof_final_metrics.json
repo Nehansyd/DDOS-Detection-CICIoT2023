@@ -1,0 +1,22 @@
+{
+    "Experiment": "B",
+    "Algorithm": "HNSW-based Approximate LOF",
+    "K": 20,
+    "Test_Records": 23005957,
+    "Threshold": 17.932652585838635,
+    "Target_Validation_FPR": 0.01,
+    "Accuracy": 0.9745498089907757,
+    "Precision": 0.9999290615731169,
+    "Recall": 0.9744352370605113,
+    "F1_Score": 0.9870175558097473,
+    "FPR": 0.009577300766062754,
+    "ROC_AUC": 0.9905459193937383,
+    "PR_AUC": 0.9999005365414169,
+    "TN": 163290,
+    "FP": 1579,
+    "FN": 583927,
+    "TP": 22257161,
+    "Sampling": false,
+    "Approximate_Neighbour_Search": true,
+    "Actual_Validation_FPR": 0.010001892910135618
+}

@@ -1,0 +1,10 @@
+{
+    "checks_passed": 17,
+    "checks_failed": 0,
+    "ready_to_continue": true,
+    "model": "Approximate OCSVM",
+    "features": 39,
+    "validation_records": 23001190,
+    "test_records": 23005957,
+    "explanation_sampling": false
+}

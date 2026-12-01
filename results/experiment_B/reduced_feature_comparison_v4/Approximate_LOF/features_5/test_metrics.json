@@ -1,0 +1,24 @@
+{
+    "Model": "Approximate_LOF",
+    "Feature_Count": 5,
+    "Features": [
+        "Number",
+        "ack_count",
+        "Header_Length",
+        "syn_flag_number",
+        "Tot sum"
+    ],
+    "Threshold": 106470957056.0,
+    "Test_Records": 23005957,
+    "Accuracy": 0.16288459549846154,
+    "Precision": 0.9995041833484244,
+    "Recall": 0.15692006440323683,
+    "F1": 0.27125384326258234,
+    "FPR": 0.010784319671981998,
+    "ROC_AUC": 0.9134701754797583,
+    "PR_AUC": 0.9988245320628828,
+    "TN": 163091,
+    "FP": 1778,
+    "FN": 19256863,
+    "TP": 3584225
+}

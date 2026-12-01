@@ -1,0 +1,7 @@
+Issue,Affected_Records
+Missing_Std,704
+Missing_Variance,705
+Missing_Both_Std_Variance,704
+Positive_Infinity_Rate,1037
+Negative_IAT,2
+Zero_Time_To_Live,485

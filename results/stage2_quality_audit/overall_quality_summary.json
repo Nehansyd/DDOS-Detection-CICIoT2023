@@ -1,0 +1,23 @@
+{
+    "Total_Rows_Expected": 46776700,
+    "Total_Rows_Processed": 46776700,
+    "Total_Batches": 468,
+    "Total_Features_Audited": 39,
+    "Total_Categories": 34,
+    "Total_Missing_Feature_Cells": 1449,
+    "Total_Positive_Infinity_Cells": 1037,
+    "Total_Negative_Infinity_Cells": 0,
+    "Total_Infinity_Cells": 1037,
+    "Duplicate_Rows_Within_Batches": 14100966,
+    "Duplicate_Check_Scope": "Within each 100,000-row batch only; not a global duplicate count",
+    "Missing_Metadata": {
+        "Attack_Category": 0,
+        "Label": 0,
+        "Source_File": 0
+    },
+    "Label_Counts": {
+        "0": 1098191,
+        "1": 45678509
+    },
+    "Elapsed_Seconds": 146.14
+}

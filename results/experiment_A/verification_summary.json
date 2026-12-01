@@ -1,0 +1,11 @@
+{
+    "Total_Records": 46776700,
+    "Total_Benign_Records": 1098191,
+    "Total_Attack_Records": 45678509,
+    "Unique_Source_Files": 309,
+    "Source_File_Overlap": 0,
+    "Training_Contains_Only_Benign": true,
+    "All_Record_Counts_Match": true,
+    "Complete_Dataset_Preserved": true,
+    "Source_File_Separation_Passed": true
+}

@@ -1,0 +1,19 @@
+{
+    "Configuration": "RFF-1024-NU-0.01",
+    "RFF_Components": 1024,
+    "Nu": 0.01,
+    "Gamma": 0.02564102564102564,
+    "Threshold": 0.002074306597933173,
+    "Validation_Accuracy": 0.9775445531296424,
+    "Validation_Precision": 0.9999266266935941,
+    "Validation_Recall": 0.9774552476831775,
+    "Validation_F1": 0.9885632524752878,
+    "Validation_FPR": 0.010001892910135618,
+    "TP": 22322557,
+    "FP": 1638,
+    "TN": 162131,
+    "FN": 514864,
+    "Training_Time_Seconds": 2.8689560890197754,
+    "Validation_Time_Seconds": 65.05561995506287,
+    "Total_Time_Seconds": 67.92466497421265
+}

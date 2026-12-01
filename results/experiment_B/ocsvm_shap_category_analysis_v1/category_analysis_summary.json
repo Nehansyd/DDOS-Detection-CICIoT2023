@@ -1,0 +1,18 @@
+{
+    "model": "RFF-based Approximate OCSVM",
+    "experiment": "B",
+    "source": "/Users/nehan/DDoS_SHAP_Research/results/experiment_B/ocsvm_analytic_shap_full_validation_v2/category_wise_feature_importance.csv",
+    "attack_categories": 33,
+    "features_per_category": 39,
+    "attack_records": 22837421,
+    "benign_records": 163769,
+    "validation_records": 23001190,
+    "category_record_totals_verified": true,
+    "benign_excluded_from_attack_ranking": true,
+    "outputs": [
+        "all_attack_category_feature_rankings.csv",
+        "top_10_features_per_attack_category.csv",
+        "cross_category_feature_stability.csv",
+        "category_summary.csv"
+    ]
+}

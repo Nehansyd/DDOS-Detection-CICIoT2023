@@ -1,0 +1,70 @@
+{
+    "Experiment": "Experiment B",
+    "Raw_Total_Records": 46776700,
+    "Processed_Total_Records": 46776700,
+    "Feature_Count": 39,
+    "Split_Results": {
+        "train": {
+            "Raw_Records": 769553,
+            "Processed_Records": 769553,
+            "Label_Counts": {
+                "0": 769553
+            },
+            "Missing_Feature_Values": 0,
+            "Nonfinite_Feature_Values": 0
+        },
+        "validation": {
+            "Raw_Records": 23001190,
+            "Processed_Records": 23001190,
+            "Label_Counts": {
+                "0": 163769,
+                "1": 22837421
+            },
+            "Missing_Feature_Values": 0,
+            "Nonfinite_Feature_Values": 0
+        },
+        "test": {
+            "Raw_Records": 23005957,
+            "Processed_Records": 23005957,
+            "Label_Counts": {
+                "0": 164869,
+                "1": 22841088
+            },
+            "Missing_Feature_Values": 0,
+            "Nonfinite_Feature_Values": 0
+        }
+    },
+    "Checks": {
+        "Correct_Feature_Count": true,
+        "Parameter_Report_Feature_Count": true,
+        "Parameter_Feature_Order_Correct": true,
+        "Parameters_Are_Finite": true,
+        "Scaler_Scales_Are_Positive": true,
+        "train_Record_Count_Preserved": true,
+        "train_Feature_And_Metadata_Columns_Correct": true,
+        "train_Numerical_Features_Are_Float32": true,
+        "train_No_Missing_Feature_Values": true,
+        "train_No_Nonfinite_Feature_Values": true,
+        "train_Valid_Label_Values": true,
+        "validation_Record_Count_Preserved": true,
+        "validation_Feature_And_Metadata_Columns_Correct": true,
+        "validation_Numerical_Features_Are_Float32": true,
+        "validation_No_Missing_Feature_Values": true,
+        "validation_No_Nonfinite_Feature_Values": true,
+        "validation_Valid_Label_Values": true,
+        "test_Record_Count_Preserved": true,
+        "test_Feature_And_Metadata_Columns_Correct": true,
+        "test_Numerical_Features_Are_Float32": true,
+        "test_No_Missing_Feature_Values": true,
+        "test_No_Nonfinite_Feature_Values": true,
+        "test_Valid_Label_Values": true,
+        "train_Metadata_Preserved": true,
+        "validation_Metadata_Preserved": true,
+        "test_Metadata_Preserved": true,
+        "Training_Contains_Only_Benign": true,
+        "All_Records_Preserved": true,
+        "All_Processed_Records_Match_Expected": true
+    },
+    "All_Checks_Passed": true,
+    "Parameter_Provenance_Note": "The saved preprocessing summary and parameter report document training-only fitting. This verification checks their presence and numerical validity; it does not independently reconstruct the scaler fitting history."
+}

@@ -1,0 +1,29 @@
+{
+    "Model": "Approximate_LOF",
+    "Feature_Count": 10,
+    "Features": [
+        "Number",
+        "ack_count",
+        "Header_Length",
+        "syn_flag_number",
+        "Tot sum",
+        "HTTPS",
+        "IAT",
+        "TCP",
+        "rst_count",
+        "syn_count"
+    ],
+    "Threshold": 34.163673400878906,
+    "Test_Records": 23005957,
+    "Accuracy": 0.9746136620180591,
+    "Precision": 0.9999251136042795,
+    "Recall": 0.9745034036907524,
+    "F1": 0.9870506003207479,
+    "FPR": 0.010111057870187847,
+    "ROC_AUC": 0.9885007855593433,
+    "PR_AUC": 0.9999037641656745,
+    "TN": 163202,
+    "FP": 1667,
+    "FN": 582370,
+    "TP": 22258718
+}

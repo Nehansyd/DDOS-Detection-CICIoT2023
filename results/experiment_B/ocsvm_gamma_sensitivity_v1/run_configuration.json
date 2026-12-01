@@ -1,0 +1,161 @@
+{
+  "algorithm": "Approximate RFF + SGD One-Class SVM (not exact conventional kernel OCSVM)",
+  "checkpointing": "atomic per-training-batch model checkpoints and per-scoring-batch score/label memmap offsets",
+  "experiment": "Experiment B OCSVM Gamma Sensitivity Analysis",
+  "fixed_settings": {
+    "RFF_components": 1024,
+    "feature_count": 39,
+    "feature_order": [
+      "Header_Length",
+      "Protocol Type",
+      "Time_To_Live",
+      "Rate",
+      "fin_flag_number",
+      "syn_flag_number",
+      "rst_flag_number",
+      "psh_flag_number",
+      "ack_flag_number",
+      "ece_flag_number",
+      "cwr_flag_number",
+      "ack_count",
+      "syn_count",
+      "fin_count",
+      "rst_count",
+      "HTTP",
+      "HTTPS",
+      "DNS",
+      "Telnet",
+      "SMTP",
+      "SSH",
+      "IRC",
+      "TCP",
+      "UDP",
+      "DHCP",
+      "ARP",
+      "ICMP",
+      "IGMP",
+      "IPv",
+      "LLC",
+      "Tot sum",
+      "Min",
+      "Max",
+      "AVG",
+      "Std",
+      "Tot size",
+      "IAT",
+      "Number",
+      "Variance"
+    ],
+    "model_settings": {
+      "average": false,
+      "fit_intercept": true,
+      "learning_rate": "optimal",
+      "random_state": 42,
+      "shuffle": false
+    },
+    "nu": 0.01,
+    "random_seed": 42,
+    "retraining_split": false,
+    "sampling": false,
+    "scoring_batch_size": 20000,
+    "threshold_calibration": "99th percentile of all benign validation anomaly scores using numpy.quantile; prediction score > threshold",
+    "training_batch_size": 10000,
+    "training_method": "partial_fit per batch; all benign rows",
+    "training_order": "existing train.parquet order"
+  },
+  "gamma_grid": [
+    {
+      "gamma": 0.00641025641025641,
+      "is_production_reference": false,
+      "label": "gamma_0p00641025641026",
+      "multiplier_from_production": 0.25
+    },
+    {
+      "gamma": 0.01282051282051282,
+      "is_production_reference": false,
+      "label": "gamma_0p0128205128205",
+      "multiplier_from_production": 0.5
+    },
+    {
+      "gamma": 0.02564102564102564,
+      "is_production_reference": true,
+      "label": "gamma_0p025641025641",
+      "multiplier_from_production": 1.0
+    },
+    {
+      "gamma": 0.05128205128205128,
+      "is_production_reference": false,
+      "label": "gamma_0p0512820512821",
+      "multiplier_from_production": 2.0
+    },
+    {
+      "gamma": 0.10256410256410256,
+      "is_production_reference": false,
+      "label": "gamma_0p102564102564",
+      "multiplier_from_production": 4.0
+    }
+  ],
+  "grid_rationale": "Five log-spaced values at factors 1/4, 1/2, 1, 2, and 4 around production gamma. The symmetric factor-of-two steps probe both smoother and more localized RBF similarities while changing gamma alone.",
+  "output_directory": "/Users/nehan/DDoS_SHAP_Research/results/experiment_B/ocsvm_gamma_sensitivity_v1",
+  "production_reference": {
+    "RFF_components": 1024,
+    "gamma": 0.02564102564102564,
+    "gamma_fraction": "1/39",
+    "nu": 0.01,
+    "random_seed": 42,
+    "saved_SGD_settings": {
+      "average": false,
+      "fit_intercept": true,
+      "learning_rate": "optimal",
+      "random_state": 42,
+      "shuffle": false
+    },
+    "saved_model_checks": {
+      "feature_order": true,
+      "model_type": true,
+      "nu": true,
+      "rff_components": true,
+      "rff_gamma": true,
+      "rff_seed": true,
+      "saved_final_configuration": true,
+      "saved_nu_configuration": true
+    },
+    "scoring_batch_size": 20000,
+    "training_batch_size": 10000
+  },
+  "saved_production_test_metrics": {
+    "Accuracy": 0.9775835884592847,
+    "Actual_Validation_FPR": 0.010001892910135618,
+    "Attack_Test_Records": 22841088,
+    "Benign_Test_Records": 164869,
+    "Elapsed_Time_Seconds": 154.256249583,
+    "Experiment": "B",
+    "F1_Score": 0.9885827925920221,
+    "FN": 514130,
+    "FP": 1581,
+    "FPR": 0.009589431609338324,
+    "Features": 39,
+    "Gamma": 0.02564102564102564,
+    "Model": "Approximate RFF-SGD One-Class SVM",
+    "Nu": 0.01,
+    "PR_AUC": 0.9999239555540641,
+    "Precision": 0.999929193755131,
+    "RFF_Components": 1024,
+    "ROC_AUC": 0.9902437132166462,
+    "Recall": 0.9774910021799312,
+    "Sampling_Used": false,
+    "TN": 163288,
+    "TP": 22326958,
+    "Target_Validation_FPR": 0.01,
+    "Test_Records": 23005957,
+    "Threshold": 0.002074245677153618,
+    "Validation_Attack_Records": 22837421,
+    "Validation_Benign_Records": 163769
+  },
+  "saved_production_threshold": 0.002074245677153618,
+  "split_rows": {
+    "test": 23005957,
+    "train": 769553,
+    "validation": 23001190
+  }
+}

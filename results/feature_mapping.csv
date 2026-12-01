@@ -1,0 +1,40 @@
+Feature,Feature_Group,Preliminary_Meaning,Observed_Data_Types,Observed_Value_Representation,Exact_Distinct_NonMissing_Values,Mapping_Status
+ARP,Protocol/service indicators,ARP-related indicator or count; verify encoding.,float64,Numeric; inspect meaning and cardinality,476,Preliminary - verify against official documentation
+AVG,Traffic statistics,Average statistic; verify underlying measurement.,float64,Numeric; inspect meaning and cardinality,134269,Preliminary - verify against official documentation
+DHCP,Protocol/service indicators,DHCP-related indicator or count; verify encoding.,float64,Numeric; inspect meaning and cardinality,162,Preliminary - verify against official documentation
+DNS,Protocol/service indicators,DNS-related indicator or count; verify encoding.,float64,Numeric; inspect meaning and cardinality,409,Preliminary - verify against official documentation
+HTTP,Protocol/service indicators,HTTP-related indicator or count; verify encoding.,float64,Numeric; inspect meaning and cardinality,681,Preliminary - verify against official documentation
+HTTPS,Protocol/service indicators,HTTPS-related indicator or count; verify encoding.,float64,Numeric; inspect meaning and cardinality,870,Preliminary - verify against official documentation
+Header_Length,Packet/header,Header length; exact definition and unit need documentation verification.,float64,Numeric; inspect meaning and cardinality,5795,Preliminary - verify against official documentation
+IAT,Timing,Inter-arrival-time feature; verify unit and aggregation.,float64,Numeric; inspect meaning and cardinality,1117479,Preliminary - verify against official documentation
+ICMP,Protocol/service indicators,ICMP-related indicator or count; verify encoding.,float64,Numeric; inspect meaning and cardinality,1018,Preliminary - verify against official documentation
+IGMP,Protocol/service indicators,IGMP-related indicator or count; verify encoding.,float64,Numeric; inspect meaning and cardinality,40,Preliminary - verify against official documentation
+IPv,Protocol/service indicators,IPv-related feature; verify exact meaning and encoding.,float64,Numeric; inspect meaning and cardinality,476,Preliminary - verify against official documentation
+IRC,Protocol/service indicators,IRC-related indicator or count; verify encoding.,float64,Numeric; inspect meaning and cardinality,35,Preliminary - verify against official documentation
+LLC,Protocol/service indicators,LLC-related feature; verify exact meaning and encoding.,float64,Numeric; inspect meaning and cardinality,476,Preliminary - verify against official documentation
+Max,Traffic statistics,Maximum statistic; verify underlying measurement.,"float64, int64",Numeric; inspect meaning and cardinality,8635,Preliminary - verify against official documentation
+Min,Traffic statistics,Minimum statistic; verify underlying measurement.,"float64, int64",Numeric; inspect meaning and cardinality,1471,Preliminary - verify against official documentation
+Number,Counts,Count feature; verify which entity is counted.,"float64, int64",Numeric; inspect meaning and cardinality,100,Preliminary - verify against official documentation
+Protocol Type,Protocol,Numeric protocol identifier or encoding; verify its encoding.,int64,Numeric; inspect meaning and cardinality,6,Preliminary - verify against official documentation
+Rate,Traffic measurement,"Traffic rate; verify formula, unit and calculation window.",float64,Numeric; inspect meaning and cardinality,1079254,Preliminary - verify against official documentation
+SMTP,Protocol/service indicators,SMTP-related indicator or count; verify encoding.,float64,Numeric; inspect meaning and cardinality,24,Preliminary - verify against official documentation
+SSH,Protocol/service indicators,SSH-related indicator or count; verify encoding.,float64,Numeric; inspect meaning and cardinality,78,Preliminary - verify against official documentation
+Std,Traffic statistics,Standard-deviation statistic; verify underlying measurement.,float64,Numeric; inspect meaning and cardinality,2779706,Preliminary - verify against official documentation
+TCP,Protocol/service indicators,TCP-related indicator or count; verify encoding.,float64,Numeric; inspect meaning and cardinality,1275,Preliminary - verify against official documentation
+Telnet,Protocol/service indicators,Telnet-related indicator or count; verify encoding.,float64,Numeric; inspect meaning and cardinality,23,Preliminary - verify against official documentation
+Time_To_Live,Packet/header,IP time-to-live (TTL) value.,float64,Numeric; inspect meaning and cardinality,23654,Preliminary - verify against official documentation
+Tot size,Packet/traffic size,Total-size statistic; verify unit and aggregation.,float64,Numeric; inspect meaning and cardinality,134269,Preliminary - verify against official documentation
+Tot sum,Traffic statistics,Total-sum statistic; verify what is summed.,"float64, int64",Numeric; inspect meaning and cardinality,112786,Preliminary - verify against official documentation
+UDP,Protocol/service indicators,UDP-related indicator or count; verify encoding.,float64,Numeric; inspect meaning and cardinality,1218,Preliminary - verify against official documentation
+Variance,Traffic statistics,Variance statistic; verify underlying measurement.,float64,Numeric; inspect meaning and cardinality,2959307,Preliminary - verify against official documentation
+ack_count,Packet/flag counts,ACK-related count; verify aggregation.,"float64, int64",Numeric; inspect meaning and cardinality,101,Preliminary - verify against official documentation
+ack_flag_number,TCP flags,ACK-flag-related feature; verify exact calculation.,float64,Numeric; inspect meaning and cardinality,1518,Preliminary - verify against official documentation
+cwr_flag_number,TCP flags,CWR-flag-related feature; verify exact calculation.,float64,Numeric; inspect meaning and cardinality,40,Preliminary - verify against official documentation
+ece_flag_number,TCP flags,ECE-flag-related feature; verify exact calculation.,float64,Numeric; inspect meaning and cardinality,67,Preliminary - verify against official documentation
+fin_count,Packet/flag counts,FIN-related count; verify aggregation.,"float64, int64",Numeric; inspect meaning and cardinality,101,Preliminary - verify against official documentation
+fin_flag_number,TCP flags,FIN-flag-related feature; verify exact calculation.,float64,Numeric; inspect meaning and cardinality,456,Preliminary - verify against official documentation
+psh_flag_number,TCP flags,PSH-flag-related feature; verify exact calculation.,float64,Numeric; inspect meaning and cardinality,971,Preliminary - verify against official documentation
+rst_count,Packet/flag counts,RST-related count; verify aggregation.,"float64, int64",Numeric; inspect meaning and cardinality,101,Preliminary - verify against official documentation
+rst_flag_number,TCP flags,RST-flag-related feature; verify exact calculation.,float64,Numeric; inspect meaning and cardinality,859,Preliminary - verify against official documentation
+syn_count,Packet/flag counts,SYN-related count; verify aggregation.,"float64, int64",Numeric; inspect meaning and cardinality,101,Preliminary - verify against official documentation
+syn_flag_number,TCP flags,SYN-flag-related feature; verify exact calculation.,float64,Numeric; inspect meaning and cardinality,813,Preliminary - verify against official documentation

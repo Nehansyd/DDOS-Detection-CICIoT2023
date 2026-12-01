@@ -1,0 +1,85 @@
+{
+  "batch_size": 20000,
+  "calibration": "99th percentile of all benign validation LOF scores, prediction uses score >= threshold",
+  "checkpointing": "Per parquet batch; resumable by row offset",
+  "epsilon": 1e-12,
+  "experiment": "B",
+  "features": [
+    "Header_Length",
+    "Protocol Type",
+    "Time_To_Live",
+    "Rate",
+    "fin_flag_number",
+    "syn_flag_number",
+    "rst_flag_number",
+    "psh_flag_number",
+    "ack_flag_number",
+    "ece_flag_number",
+    "cwr_flag_number",
+    "ack_count",
+    "syn_count",
+    "fin_count",
+    "rst_count",
+    "HTTP",
+    "HTTPS",
+    "DNS",
+    "Telnet",
+    "SMTP",
+    "SSH",
+    "IRC",
+    "TCP",
+    "UDP",
+    "DHCP",
+    "ARP",
+    "ICMP",
+    "IGMP",
+    "IPv",
+    "LLC",
+    "Tot sum",
+    "Min",
+    "Max",
+    "AVG",
+    "Std",
+    "Tot size",
+    "IAT",
+    "Number",
+    "Variance"
+  ],
+  "grid": [
+    {
+      "K": 10,
+      "ef_search": 100
+    },
+    {
+      "K": 20,
+      "ef_search": 50
+    },
+    {
+      "K": 20,
+      "ef_search": 100
+    },
+    {
+      "K": 20,
+      "ef_search": 200
+    },
+    {
+      "K": 40,
+      "ef_search": 100
+    }
+  ],
+  "index": "/Users/nehan/DDoS_SHAP_Research/results/experiment_B/lof_baseline/lof_hnsw_index.bin",
+  "output_directory": "/Users/nehan/DDoS_SHAP_Research/results/experiment_B/lof_full_feature_robustness_v1",
+  "production_reference": "K=20, ef_search=100; production outputs remain untouched and are compared after recomputation",
+  "retraining": false,
+  "sampling": false,
+  "scope": "39-feature LOF robustness",
+  "split_rows": {
+    "test": 23005957,
+    "train": 769553,
+    "validation": 23001190
+  },
+  "target_validation_fpr": 0.01,
+  "threads": 2,
+  "training_search": "HNSW knn_query(K+1), standard labels/distances assignment; remove self by row ID, retain first K; sqrt squared-L2 distances",
+  "validation_test_search": "HNSW knn_query(K), standard labels/distances assignment; sqrt squared-L2 distances"
+}

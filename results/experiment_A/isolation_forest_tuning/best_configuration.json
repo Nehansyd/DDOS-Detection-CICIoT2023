@@ -1,0 +1,21 @@
+{
+    "Experiment": "Experiment A",
+    "Model": "Isolation Forest",
+    "Training_Records": 605998,
+    "Validation_Records": 23051771,
+    "Number_of_Features": 39,
+    "N_Estimators": 200,
+    "Max_Samples": 1.0,
+    "Max_Features": 1.0,
+    "Contamination": "auto",
+    "Bootstrap": false,
+    "Random_State": 42,
+    "N_Jobs": 2,
+    "Target_Validation_Benign_FPR": 0.01,
+    "Selected_By": "Highest validation recall; F1 used as tie-breaker",
+    "Best_Validation_Recall": 0.9656139037801296,
+    "Best_Validation_F1": 0.9824778539867107,
+    "Best_Validation_FPR": 0.010005237537741081,
+    "Test_Data_Used_During_Tuning": false,
+    "All_Training_Records_Used_Per_Tree": true
+}

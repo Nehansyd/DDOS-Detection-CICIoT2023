@@ -1,0 +1,17 @@
+{
+    "Experiment": "Experiment B",
+    "Model": "Isolation Forest",
+    "Batch_Size": 20000,
+    "Validation_Records": 23001190,
+    "Validation_Benign_Records": 163769,
+    "Test_Records": 23005957,
+    "Threshold_Calibration": "Benign validation anomaly-score quantiles",
+    "Thresholds": {
+        "0.005": 0.06624278011914916,
+        "0.01": 0.05043122441263609,
+        "0.02": 0.03177328104235276,
+        "0.05": 0.0005578078084519828
+    },
+    "Test_Threshold_Selection": false,
+    "Test_Score_Column": "Anomaly_Score"
+}

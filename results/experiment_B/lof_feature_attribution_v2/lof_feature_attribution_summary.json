@@ -1,0 +1,23 @@
+{
+    "model": "HNSW-based Approximate LOF",
+    "experiment": "B",
+    "method": "Fixed-neighbour Euclidean distance decomposition; not SHAP",
+    "validation_records_expected": 23001190,
+    "validation_records_processed": 23001190,
+    "benign_records_processed": 163769,
+    "attack_records_processed": 22837421,
+    "features": 39,
+    "neighbours": 20,
+    "attack_categories": 33,
+    "category_record_totals_verified": true,
+    "all_records_processed": true,
+    "maximum_absolute_reconstruction_error": 327680.0,
+    "maximum_relative_reconstruction_error": 5.62700961381779e-07,
+    "all_reconstruction_checks_passed": true,
+    "outputs": [
+        "overall_feature_importance.csv",
+        "category_feature_rankings.csv",
+        "most_important_feature_by_category.csv",
+        "cross_category_feature_stability.csv"
+    ]
+}

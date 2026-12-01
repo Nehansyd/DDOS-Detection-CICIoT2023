@@ -1,0 +1,165 @@
+{
+  "title": "Experiment B computational efficiency assessment",
+  "models": [
+    {
+      "model": "Isolation Forest",
+      "configuration": "100 trees; max_samples=1.0; 39 features",
+      "training_records": 769553,
+      "fit_time_seconds": 18.12579321861267,
+      "fit_time_source": "results/experiment_B/isolation_forest_tuning/best_configuration.json",
+      "hnsw_index_construction_seconds": null,
+      "lof_density_preparation_seconds": null,
+      "lof_density_preparation_note": "Not applicable",
+      "validation_records": 23001190,
+      "validation_model_call_seconds": 62.03560507800006,
+      "validation_records_per_second": 370774.00907236425,
+      "validation_process_peak_rss_bytes_measured": 806125568,
+      "test_records": 23005957,
+      "test_model_call_seconds": 62.32490717700011,
+      "test_records_per_second": 369129.4226024927,
+      "test_process_peak_rss_bytes_measured": 770129920,
+      "measurement_batch_size": 20000,
+      "threads": "2 (LOF); sklearn defaults for others",
+      "scoring_timing_definition": "Accumulated time inside in-memory model scoring call only; excludes parquet decode, pandas conversion, score writes/checkpoint fsync, thresholding, metrics, and model/index load. Throughput uses this same numerator/denominator.",
+      "setup_seconds_validation_process": 1.7132255,
+      "setup_seconds_test_process": 1.386976208,
+      "peak_memory_method": "Measured process high-water RSS via getrusage(RUSAGE_SELF).ru_maxrss; macOS returns bytes; includes imports, artifact load, scorer allocations and process overhead."
+    },
+    {
+      "model": "HNSW-based Approximate LOF",
+      "configuration": "K=20; HNSW M=16, ef_construction=200, ef_search=100; 2 threads",
+      "training_records": 769553,
+      "fit_time_seconds": null,
+      "fit_time_source": null,
+      "hnsw_index_construction_seconds": null,
+      "lof_density_preparation_seconds": 0.08145403861999512,
+      "lof_density_preparation_note": "HNSW index construction and full training-neighbour query timing were not persisted. Tuning records 0.081454 s to calculate LRD from already saved neighbour arrays; this excludes index construction and neighbour search.",
+      "validation_records": 23001190,
+      "validation_model_call_seconds": 250.733522501,
+      "validation_records_per_second": 91735.59949451221,
+      "validation_process_peak_rss_bytes_measured": 662323200,
+      "test_records": 23005957,
+      "test_model_call_seconds": 265.40388644600046,
+      "test_records_per_second": 86682.81880898844,
+      "test_process_peak_rss_bytes_measured": 682868736,
+      "measurement_batch_size": 20000,
+      "threads": "2 (LOF); sklearn defaults for others",
+      "scoring_timing_definition": "Accumulated time inside in-memory model scoring call only; excludes parquet decode, pandas conversion, score writes/checkpoint fsync, thresholding, metrics, and model/index load. Throughput uses this same numerator/denominator.",
+      "setup_seconds_validation_process": 1.3897979999999999,
+      "setup_seconds_test_process": 1.373689333,
+      "peak_memory_method": "Measured process high-water RSS via getrusage(RUSAGE_SELF).ru_maxrss; macOS returns bytes; includes imports, artifact load, scorer allocations and process overhead."
+    },
+    {
+      "model": "RFF + incremental SGDOneClassSVM",
+      "configuration": "RBFSampler=1024; gamma=1/39; nu=0.01; seed=42; incremental partial_fit",
+      "training_records": 769553,
+      "fit_time_seconds": 3.1380966670000134,
+      "fit_time_source": "results/experiment_B/ocsvm_gamma_sensitivity_v1/gamma_0p025641025641/training_complete.json",
+      "hnsw_index_construction_seconds": null,
+      "lof_density_preparation_seconds": null,
+      "lof_density_preparation_note": "Not applicable",
+      "validation_records": 23001190,
+      "validation_model_call_seconds": 62.32634127100017,
+      "validation_records_per_second": 369044.44462717447,
+      "validation_process_peak_rss_bytes_measured": 889765888,
+      "test_records": 23005957,
+      "test_model_call_seconds": 62.16028881099992,
+      "test_records_per_second": 370106.98373603524,
+      "test_process_peak_rss_bytes_measured": 886226944,
+      "measurement_batch_size": 20000,
+      "threads": "2 (LOF); sklearn defaults for others",
+      "scoring_timing_definition": "Accumulated time inside in-memory model scoring call only; excludes parquet decode, pandas conversion, score writes/checkpoint fsync, thresholding, metrics, and model/index load. Throughput uses this same numerator/denominator.",
+      "setup_seconds_validation_process": 1.123288042,
+      "setup_seconds_test_process": 1.0764058330000001,
+      "peak_memory_method": "Measured process high-water RSS via getrusage(RUSAGE_SELF).ru_maxrss; macOS returns bytes; includes imports, artifact load, scorer allocations and process overhead."
+    }
+  ],
+  "context": {
+    "hardware": {
+      "machine": "Apple M1",
+      "architecture": "arm64",
+      "logical_cpu_count": 8,
+      "physical_memory_bytes": 8589934592
+    },
+    "software": {
+      "os": "macOS-27.0-arm64-arm-64bit",
+      "python": "3.9.6 (default, May 22 2026, 11:13:45) \n[Clang 21.0.0 (clang-2100.1.1.101)]",
+      "numpy": "2.0.2",
+      "scikit_learn": "1.6.1",
+      "pyarrow": "21.0.0",
+      "hnswlib": "0.8.0",
+      "joblib": "1.5.3",
+      "pandas": "2.3.3",
+      "scipy": "1.13.1",
+      "threadpoolctl": "3.6.0"
+    },
+    "full_data_rows": {
+      "training": 769553,
+      "validation": 23001190,
+      "test": 23005957
+    },
+    "features": 39,
+    "scoring_batch_size": 20000,
+    "measurement_scope": "Fresh python3 process for each model/split; cached filesystem state may apply; no explicit cache purge. Model calls use saved production artifacts; no retraining or HNSW rebuild in the measurement rerun. Peak RSS is measured, not estimated."
+  },
+  "limitations": [
+    "Fit times are historical full-training timings for the production configurations and were not rerun. Isolation Forest time is from the best-configuration tuning record; RFF+SGD time is from the completed full-data gamma run.",
+    "HNSW index construction and initial full training-neighbour search durations were not found in persisted records; they are null rather than inferred.",
+    "LOF tuning records 0.081454 s for LRD calculation from precomputed training-neighbour arrays; this does not include HNSW construction or neighbour retrieval and is documented separately, not merged into a total fit time.",
+    "Measured peak RSS belongs to each fresh scoring process and includes artifact loading and process overhead, but excludes parent processes and other system processes.",
+    "The new scorer-call times exclude parquet conversion, checkpoint output, and metric computation. Previously saved validation/test stage times may include different overheads and batch handling, so they are not substituted or directly compared.",
+    "Peak RSS was collected in separate processes per split; process-local file cache behavior is not controlled. The scoring rerun processed all full validation and test records, not samples.",
+    "No winner or comprehensive performance ranking is attempted in this phase."
+  ],
+  "historical_full_data_stage_timings": [
+    {
+      "model": "Isolation Forest",
+      "metric": "validation_time_seconds",
+      "value": 7267.924757003784,
+      "source": "results/experiment_B/isolation_forest_tuning/best_configuration.json",
+      "timing_definition": "Saved tuning validation stage; full validation records. Strongly discrepant with the fresh 62.04 s in-memory scorer-call rerun; definitions/environment/implementation differ or timing artifact needs investigation, so not merged."
+    },
+    {
+      "model": "Isolation Forest",
+      "metric": "final_test_total_elapsed_seconds",
+      "value": 187.81616711616516,
+      "source": "results/experiment_B/isolation_forest_final_test/isolation_forest_final_metrics.json",
+      "timing_definition": "Whole final test pipeline elapsed; not isolated scoring time."
+    },
+    {
+      "model": "HNSW-based Approximate LOF",
+      "metric": "validation_seconds",
+      "value": 262.85889966600007,
+      "source": "results/experiment_B/lof_full_feature_robustness_v1/k20_ef100_results.json",
+      "timing_definition": "Saved full-validation stage from robustness run; stage scope may include batch/IO overhead."
+    },
+    {
+      "model": "HNSW-based Approximate LOF",
+      "metric": "test_seconds_including_metrics",
+      "value": 275.93277450000005,
+      "source": "results/experiment_B/lof_full_feature_robustness_v1/k20_ef100_results.json",
+      "timing_definition": "Saved full-test stage explicitly includes metric computation."
+    },
+    {
+      "model": "HNSW-based Approximate LOF",
+      "metric": "tuning_lrd_from_saved_neighbors_seconds",
+      "value": 0.08145403861999512,
+      "source": "results/experiment_B/lof_tuning/best_lof_configuration.json",
+      "timing_definition": "LRD calculation from already computed and saved neighbour arrays only; excludes index construction and neighbour retrieval."
+    },
+    {
+      "model": "RFF + incremental SGDOneClassSVM",
+      "metric": "validation_stage_wall_seconds",
+      "value": 69.63496125,
+      "source": "results/experiment_B/ocsvm_gamma_sensitivity_v1/summary.json (production gamma)",
+      "timing_definition": "Saved full-validation wall stage, including stage overhead; scoring sub-time 69.53975091699999 seconds."
+    },
+    {
+      "model": "RFF + incremental SGDOneClassSVM",
+      "metric": "test_stage_wall_seconds_including_auc",
+      "value": 81.43672841699996,
+      "source": "results/experiment_B/ocsvm_gamma_sensitivity_v1/summary.json (production gamma)",
+      "timing_definition": "Saved full-test wall stage includes AUC computation; scoring sub-time 70.36946691600002 seconds."
+    }
+  ]
+}

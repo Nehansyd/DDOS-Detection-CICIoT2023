@@ -1,0 +1,119 @@
+{
+  "title": "Experiment B comprehensive model comparison",
+  "version": "1.0",
+  "scope": "Synthesis of saved outputs; no training or scoring performed",
+  "full_feature_baselines": [
+    {
+      "Model": "Isolation Forest",
+      "Features": 39,
+      "Threshold": 0.42239905779283315,
+      "Validation_FPR": 0.010001892910135618,
+      "Test_Records": 23005957,
+      "Accuracy": 0.9107828463732242,
+      "Precision": 0.9999223251175271,
+      "Recall": 0.9102095749554487,
+      "F1": 0.9529591904087009,
+      "Test_FPR": 0.009795655945023019,
+      "ROC_AUC": 0.9914480771146998,
+      "PR_AUC": 0.999932092166114,
+      "TN": 163254,
+      "FP": 1615,
+      "FN": 2050911,
+      "TP": 20790177
+    },
+    {
+      "Model": "HNSW-based Approximate LOF",
+      "Features": 39,
+      "Threshold": 17.932652585838635,
+      "Validation_FPR": 0.010001892910135618,
+      "Test_Records": 23005957,
+      "Accuracy": 0.9745498089907757,
+      "Precision": 0.9999290615731169,
+      "Recall": 0.9744352370605113,
+      "F1": 0.9870175558097473,
+      "Test_FPR": 0.009577300766062754,
+      "ROC_AUC": 0.9905459193937383,
+      "PR_AUC": 0.9999005365414169,
+      "TN": 163290,
+      "FP": 1579,
+      "FN": 583927,
+      "TP": 22257161
+    },
+    {
+      "Model": "RFF + SGD Approximate OCSVM",
+      "Features": 39,
+      "Threshold": 0.002074245677153618,
+      "Validation_FPR": 0.010001892910135618,
+      "Test_Records": 23005957,
+      "Accuracy": 0.9775835884592847,
+      "Precision": 0.999929193755131,
+      "Recall": 0.9774910021799312,
+      "F1": 0.9885827925920221,
+      "Test_FPR": 0.009589431609338324,
+      "ROC_AUC": 0.9902437132166462,
+      "PR_AUC": 0.9999239555540641,
+      "TN": 163288,
+      "FP": 1581,
+      "FN": 514130,
+      "TP": 22326958
+    }
+  ],
+  "split": {
+    "Experiment": "Experiment B",
+    "Expected_Records": 46776700,
+    "Output_Records": 46776700,
+    "Split_Record_Counts": {
+      "train": 769553,
+      "validation": 23001190,
+      "test": 23005957
+    },
+    "Benign_Ratios_Percent": {
+      "train": 70.07460450868747,
+      "validation": 14.9126153829343,
+      "test": 15.012780108378232
+    },
+    "Attack_Ratios_Percent": {
+      "train": 0.0,
+      "validation": 49.99598607739145,
+      "test": 50.00401392260855
+    },
+    "Attack_Category_Count": 33,
+    "Source_File_Count": 309,
+    "Checks": {
+      "All_Records_Preserved": true,
+      "Training_Contains_Only_Benign": true,
+      "All_33_Attack_Categories_Found": true,
+      "All_309_Source_Files_Found": true,
+      "All_Splits_Non_Empty": true,
+      "Benign_train_within_0.25_percentage_points": true,
+      "Benign_validation_within_0.25_percentage_points": true,
+      "Benign_test_within_0.25_percentage_points": true,
+      "Attack_train_within_0.25_percentage_points": true,
+      "Attack_validation_within_0.25_percentage_points": true,
+      "Attack_test_within_0.25_percentage_points": true,
+      "Source_Audit_Contains_All_Sources": true
+    },
+    "All_Checks_Passed": true,
+    "Note": "Source-file overlap is intentional in Experiment B. This script checks counts and distributions, not row-by-row content identity."
+  },
+  "attack_categories": 33,
+  "all_baseline_test_rows": 23005957,
+  "files": {
+    "category_recall": "recall_by_attack_category.csv",
+    "confusion_matrices": "full_feature_confusion_matrices.csv",
+    "reduced_feature_metrics": "reduced_feature_metrics.csv",
+    "feature_ranking": "combined_feature_ranking.csv",
+    "efficiency": "efficiency_summary.csv",
+    "gamma_sensitivity": "ocsvm_gamma_sensitivity.csv",
+    "lof_k_ef_sensitivity": "lof_k_ef_search_sensitivity.csv",
+    "zero_distance_sensitivity": "reduced_lof_zero_distance_sensitivity.csv"
+  },
+  "key_caveats": [
+    "Source-file overlap across random row splits; no unseen-capture claim",
+    "Five-feature LOF unstable: 275689/769553 train records have zero K-distance",
+    "LOF index-construction and initial training-neighbor-search times missing",
+    "Historic Isolation Forest validation timer conflicts with scorer-only timing",
+    "Unified sample permutation SHAP, OCSVM analytic path attributions, and LOF distance decomposition are distinct methods",
+    "Uploaded LOF resume script has labels/distances assignment bug; saved v4 reference generator correct"
+  ]
+}

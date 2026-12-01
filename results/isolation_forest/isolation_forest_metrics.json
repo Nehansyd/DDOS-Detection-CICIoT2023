@@ -1,0 +1,22 @@
+{
+    "Model": "Isolation Forest",
+    "Training_Records": 605998,
+    "Number_of_Features": 39,
+    "Number_of_Trees": 100,
+    "Max_Samples": "auto",
+    "Threshold": 0.04112316634726664,
+    "Target_Validation_Benign_FPR": 0.01,
+    "Observed_Validation_Benign_FPR": 0.010005237537741081,
+    "Test_Records": 23118931,
+    "Test_Benign": 362361,
+    "Test_Attack": 22756570,
+    "Accuracy": 0.6468783093820385,
+    "Precision": 0.9992994712742849,
+    "Recall": 0.6417052745646642,
+    "F1_Score": 0.7815403864155828,
+    "False_Positive_Rate": 0.028250832733103175,
+    "ROC_AUC": 0.9223413401425912,
+    "PR_AUC": 0.9983739312902065,
+    "Training_Time_Seconds": 0.8038008213043213,
+    "Total_Elapsed_Seconds": 211.30902576446533
+}

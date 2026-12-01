@@ -1,0 +1,126 @@
+Total records: 1159667
+Total features: 39
+Constant features: []
+
+Unique values per feature:
+SMTP                    3
+Protocol Type           4
+Telnet                  4
+IRC                     6
+IGMP                    6
+cwr_flag_number         9
+ece_flag_number        13
+SSH                    14
+fin_count              21
+DHCP                   25
+fin_flag_number        41
+DNS                    60
+ARP                    81
+LLC                    81
+IPv                    81
+HTTP                   88
+psh_flag_number        96
+Number                100
+ack_count             101
+syn_count             101
+rst_count             101
+ICMP                  113
+rst_flag_number       146
+HTTPS                 147
+TCP                   152
+UDP                   152
+syn_flag_number       187
+ack_flag_number       192
+Min                   591
+Header_Length         884
+Time_To_Live         4420
+Max                  5003
+Tot sum             21699
+Tot size            25554
+AVG                 25554
+Std                237973
+Variance           248139
+Rate               262800
+IAT                271786
+
+Missing values:
+Header_Length       0
+Protocol Type       0
+Time_To_Live        0
+Rate                0
+fin_flag_number     0
+syn_flag_number     0
+rst_flag_number     0
+psh_flag_number     0
+ack_flag_number     0
+ece_flag_number     0
+cwr_flag_number     0
+ack_count           0
+syn_count           0
+fin_count           0
+rst_count           0
+HTTP                0
+HTTPS               0
+DNS                 0
+Telnet              0
+SMTP                0
+SSH                 0
+IRC                 0
+TCP                 0
+UDP                 0
+DHCP                0
+ARP                 0
+ICMP                0
+IGMP                0
+IPv                 0
+LLC                 0
+Tot sum             0
+Min                 0
+Max                 0
+AVG                 0
+Std                28
+Tot size            0
+IAT                 0
+Number              0
+Variance           28
+
+Infinite values:
+Header_Length       0
+Protocol Type       0
+Time_To_Live        0
+Rate               35
+fin_flag_number     0
+syn_flag_number     0
+rst_flag_number     0
+psh_flag_number     0
+ack_flag_number     0
+ece_flag_number     0
+cwr_flag_number     0
+ack_count           0
+syn_count           0
+fin_count           0
+rst_count           0
+HTTP                0
+HTTPS               0
+DNS                 0
+Telnet              0
+SMTP                0
+SSH                 0
+IRC                 0
+TCP                 0
+UDP                 0
+DHCP                0
+ARP                 0
+ICMP                0
+IGMP                0
+IPv                 0
+LLC                 0
+Tot sum             0
+Min                 0
+Max                 0
+AVG                 0
+Std                 0
+Tot size            0
+IAT                 0
+Number              0
+Variance            0

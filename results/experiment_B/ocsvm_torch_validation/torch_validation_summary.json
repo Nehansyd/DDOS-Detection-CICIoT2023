@@ -1,0 +1,17 @@
+{
+    "records_checked": 10000,
+    "features": 39,
+    "sklearn_vs_saved_scores_passed": false,
+    "torch_cpu_vs_sklearn_passed": true,
+    "mps_available": true,
+    "torch_mps_vs_sklearn_passed": true,
+    "sklearn_max_absolute_difference": 3.4346342017016473e-08,
+    "sklearn_mean_absolute_difference": 1.6198243373059807e-09,
+    "torch_cpu_max_absolute_difference": 0.0,
+    "torch_cpu_mean_absolute_difference": 0.0,
+    "torch_cpu_max_relative_difference": 0.0,
+    "torch_mps_max_absolute_difference": 3.2294462350840325e-08,
+    "torch_mps_mean_absolute_difference": 1.5544256590446087e-09,
+    "torch_mps_max_relative_difference": 0.002355625222470524,
+    "differentiable_model_validated": false
+}

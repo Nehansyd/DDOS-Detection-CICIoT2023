@@ -1,0 +1,28 @@
+{
+    "experiment": "B",
+    "model": "RFF-based Approximate One-Class SVM",
+    "explanation_method": "Analytical interventional SHAP for a linear model in the RFF-transformed feature space",
+    "device": "mps",
+    "original_feature_count": 39,
+    "rff_component_count": 1024,
+    "training_reference_records": 769553,
+    "validation_records_explained": 23001190,
+    "validation_coverage_percent": 100.0,
+    "random_sampling": false,
+    "background_reference": "Mean of RFF representations of all benign training records",
+    "shap_base_value": -0.011200128778059981,
+    "individual_explanation_matrix_saved": false,
+    "outputs": [
+        "background_mean_rff.npy",
+        "overall_rff_shap_importance.csv",
+        "category_wise_rff_shap_importance.csv",
+        "top_50_rff_components.csv",
+        "shap_summary.json"
+    ],
+    "interpretation_warning": "RFF components are transformed dimensions, not original network features. Do not label them as the original 39 network features.",
+    "shap_base_value_original_v1": 0.011200128778059981,
+    "sign_convention": "Higher output means more anomalous. SHAP values explain negative decision_function.",
+    "sign_correction": "Signed SHAP contributions and base value were negated to match the anomaly-score output. Mean absolute SHAP values and importance rankings are unchanged.",
+    "corrected_from": "/Users/nehan/DDoS_SHAP_Research/results/experiment_B/ocsvm_rff_shap_full_validation_v1",
+    "output_version": "corrected_v2"
+}

@@ -1,0 +1,31 @@
+{
+    "experiment": "B",
+    "model": "RFF-based Approximate One-Class SVM",
+    "explanation_method": "Monte Carlo Gradient SHAP using random interpolation paths and background records from the complete benign training population",
+    "device": "mps",
+    "original_feature_count": 39,
+    "training_background_records": 769553,
+    "validation_records_explained": 23001190,
+    "validation_coverage_percent": 100.0,
+    "background_draws_per_record": 10,
+    "random_validation_sampling": false,
+    "background_sampling": "Random draws with replacement from all benign training records",
+    "individual_explanation_matrix_saved": true,
+    "individual_explanation_shape": [
+        23001190,
+        39
+    ],
+    "individual_explanation_dtype": "float32",
+    "feature_importance_measure": "Mean absolute SHAP value",
+    "signed_contribution_measure": "Mean signed SHAP value",
+    "random_seed": 42,
+    "outputs": [
+        "background_training_data.f32",
+        "validation_shap_values.f32",
+        "overall_feature_importance.csv",
+        "category_wise_feature_importance.csv",
+        "feature_ranking.csv",
+        "gradient_shap_checkpoint.npz"
+    ],
+    "limitations": "Gradient SHAP is a Monte Carlo approximation. Ten background interpolation paths are used per validation record. Full validation coverage does not imply exhaustive exact Shapley values."
+}

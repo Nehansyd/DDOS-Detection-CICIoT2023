@@ -1,0 +1,11 @@
+{
+  "attack_validation_records": 22837421,
+  "benign_validation_records": 163769,
+  "prediction_rule": "anomaly score > threshold",
+  "quantile_method": "numpy.quantile default (linear), 99th percentile of all benign validation scores",
+  "signature": "gamma-v1:0.05128205128205128:23001190:299832298:1794170500000000000:quantile0.99:greater-than",
+  "target_validation_fpr": 0.01,
+  "threshold": 0.0012328442958667299,
+  "validation_fpr": 0.010001892910135618,
+  "validation_records": 23001190
+}

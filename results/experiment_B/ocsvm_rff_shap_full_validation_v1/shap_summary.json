@@ -1,0 +1,23 @@
+{
+    "experiment": "B",
+    "model": "RFF-based Approximate One-Class SVM",
+    "explanation_method": "Analytical interventional SHAP for a linear model in the RFF-transformed feature space",
+    "device": "mps",
+    "original_feature_count": 39,
+    "rff_component_count": 1024,
+    "training_reference_records": 769553,
+    "validation_records_explained": 23001190,
+    "validation_coverage_percent": 100.0,
+    "random_sampling": false,
+    "background_reference": "Mean of RFF representations of all benign training records",
+    "shap_base_value": 0.011200128778059981,
+    "individual_explanation_matrix_saved": false,
+    "outputs": [
+        "background_mean_rff.npy",
+        "overall_rff_shap_importance.csv",
+        "category_wise_rff_shap_importance.csv",
+        "top_50_rff_components.csv",
+        "validation_checkpoint.npz"
+    ],
+    "interpretation_warning": "RFF components are transformed dimensions, not original network features. Do not label them as the original 39 network features."
+}

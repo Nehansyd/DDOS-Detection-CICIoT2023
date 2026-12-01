@@ -1,0 +1,22 @@
+{
+    "Experiment": "Experiment B",
+    "Model": "HNSW-based Approximate LOF",
+    "Training_Records": 769553,
+    "Validation_Records": 23001190,
+    "Validation_Benign_Records": 163769,
+    "Test_Records": 23005957,
+    "Number_of_Features": 39,
+    "K_Neighbours": 20,
+    "HNSW_M": 16,
+    "EF_Construction": 200,
+    "EF_Search": 100,
+    "Threads": 2,
+    "Random_State": 42,
+    "Target_Validation_FPR": 0.01,
+    "Observed_Validation_FPR": 0.010001892910135618,
+    "Threshold_Calibration": "99th percentile of benign validation LOF scores",
+    "Neighbour_Search": "Approximate HNSW",
+    "Training_Sampling": false,
+    "Validation_Sampling": false,
+    "Test_Sampling": false
+}

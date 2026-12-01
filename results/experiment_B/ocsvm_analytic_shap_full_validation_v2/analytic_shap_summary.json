@@ -1,0 +1,39 @@
+{
+    "experiment": "B",
+    "model": "RFF-based Approximate One-Class SVM",
+    "method": "Analytically integrated expected gradients over random background draws",
+    "device": "mps",
+    "original_feature_count": 39,
+    "rff_component_count": 1024,
+    "training_background_records": 769553,
+    "validation_records_explained": 23001190,
+    "validation_coverage_percent": 100.0,
+    "background_draws_per_record": 10,
+    "validation_sampling": false,
+    "background_sampling": "Random draws with replacement from the complete benign training population",
+    "full_training_expected_anomaly_score": -0.011200126977899046,
+    "individual_explanation_matrix_saved": true,
+    "individual_explanation_shape": [
+        23001190,
+        39
+    ],
+    "individual_explanation_dtype": "float32",
+    "completeness_audit": {
+        "mean_absolute_error": 4.101113937200102e-08,
+        "root_mean_squared_error": 7.948216659523225e-08,
+        "maximum_absolute_error": 0.0002332925796508789
+    },
+    "background_reference_approximation": {
+        "mean_absolute_difference_from_full_reference": 0.001153230240810995,
+        "root_mean_squared_difference_from_full_reference": 0.0014544745599466284,
+        "maximum_absolute_difference_from_full_reference": 0.009902499616146088
+    },
+    "interpretation": "Path integration is analytical for the cosine RFF model. The expectation over the full benign training population is approximated using ten background draws per validation record. These are not exhaustive exact Shapley values.",
+    "outputs": [
+        "validation_shap_values.f32",
+        "overall_feature_importance.csv",
+        "category_wise_feature_importance.csv",
+        "feature_ranking.csv",
+        "analytic_shap_checkpoint.npz"
+    ]
+}

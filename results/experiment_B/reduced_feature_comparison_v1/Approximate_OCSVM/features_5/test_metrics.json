@@ -1,0 +1,26 @@
+{
+    "Model": "Approximate_OCSVM",
+    "Feature_Count": 5,
+    "Features": [
+        "Number",
+        "ack_count",
+        "Header_Length",
+        "syn_flag_number",
+        "Tot sum"
+    ],
+    "Threshold": 0.017635853961110115,
+    "Test_Records": 23005957,
+    "Benign_Records": 164869,
+    "Attack_Records": 22841088,
+    "Accuracy": 0.9766509604447231,
+    "Precision": 0.9999288567157669,
+    "Recall": 0.9765519050581128,
+    "F1": 0.9881021346972036,
+    "FPR": 0.009625824139165034,
+    "ROC_AUC": 0.990006247954574,
+    "PR_AUC": 0.9999265560635006,
+    "TN": 163282,
+    "FP": 1587,
+    "FN": 535580,
+    "TP": 22305508
+}

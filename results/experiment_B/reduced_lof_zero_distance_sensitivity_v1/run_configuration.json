@@ -1,0 +1,19 @@
+{
+  "train_records": 769553,
+  "validation_records": 23001190,
+  "validation_benign_records": 163769,
+  "test_records": 23005957,
+  "features": [
+    5,
+    10,
+    15,
+    20
+  ],
+  "batch_size": 20000,
+  "scenarios": [
+    "production_1e-12",
+    "positive_train_p0_1",
+    "positive_train_p1"
+  ],
+  "records_sampled": false
+}

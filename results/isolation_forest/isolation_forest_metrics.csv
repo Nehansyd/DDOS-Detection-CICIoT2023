@@ -1,0 +1,2 @@
+Model,Training_Records,Number_of_Features,Number_of_Trees,Max_Samples,Threshold,Target_Validation_Benign_FPR,Observed_Validation_Benign_FPR,Test_Records,Test_Benign,Test_Attack,Accuracy,Precision,Recall,F1_Score,False_Positive_Rate,ROC_AUC,PR_AUC,Training_Time_Seconds,Total_Elapsed_Seconds
+Isolation Forest,605998,39,100,auto,0.04112316634726664,0.01,0.010005237537741081,23118931,362361,22756570,0.6468783093820385,0.9992994712742849,0.6417052745646642,0.7815403864155828,0.028250832733103175,0.9223413401425912,0.9983739312902065,0.8038008213043213,211.30902576446533

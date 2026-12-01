@@ -1,0 +1,28 @@
+{
+  "hardware": {
+    "machine": "Apple M1",
+    "architecture": "arm64",
+    "logical_cpu_count": 8,
+    "physical_memory_bytes": 8589934592
+  },
+  "software": {
+    "os": "macOS-27.0-arm64-arm-64bit",
+    "python": "3.9.6 (default, May 22 2026, 11:13:45) \n[Clang 21.0.0 (clang-2100.1.1.101)]",
+    "numpy": "2.0.2",
+    "scikit_learn": "1.6.1",
+    "pyarrow": "21.0.0",
+    "hnswlib": "0.8.0",
+    "joblib": "1.5.3",
+    "pandas": "2.3.3",
+    "scipy": "1.13.1",
+    "threadpoolctl": "3.6.0"
+  },
+  "full_data_rows": {
+    "training": 769553,
+    "validation": 23001190,
+    "test": 23005957
+  },
+  "features": 39,
+  "scoring_batch_size": 20000,
+  "measurement_scope": "Fresh python3 process for each model/split; cached filesystem state may apply; no explicit cache purge. Model calls use saved production artifacts; no retraining or HNSW rebuild in the measurement rerun. Peak RSS is measured, not estimated."
+}

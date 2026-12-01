@@ -1,0 +1,3 @@
+Model,Spearman_Rank_Correlation,Spearman_P_Value,Top_5_Overlap,Top_10_Overlap,Top_5_Overlap_Percentage,Top_10_Overlap_Percentage
+OCSVM,0.9955465587044534,1.4748888825302475e-39,5,9,100.0,90.0
+LOF,0.9168016194331984,2.513873309447661e-16,3,7,60.0,70.0

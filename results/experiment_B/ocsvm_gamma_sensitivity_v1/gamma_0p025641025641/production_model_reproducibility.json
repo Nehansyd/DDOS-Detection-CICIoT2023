@@ -1,0 +1,9 @@
+{
+  "compared_rows": 20000,
+  "comparison_split": "validation",
+  "exact_score_matches": 20000,
+  "new_model_score_max_abs_difference": 0.0,
+  "new_model_score_mean_abs_difference": 0.0,
+  "prediction_agreement_at_saved_threshold": 1.0,
+  "saved_production_threshold": 0.002074245677153618
+}

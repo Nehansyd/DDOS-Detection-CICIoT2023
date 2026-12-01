@@ -1,0 +1,43 @@
+{
+    "experiment": "B",
+    "method": "SHAP PermutationExplainer",
+    "shap_version": "0.48.0",
+    "feature_count": 39,
+    "background_records": 20,
+    "validation_records_explained_per_model": 8,
+    "permutations": 2,
+    "models": [
+        {
+            "model": "Approximate OCSVM",
+            "background_records": 20,
+            "explained_records": 8,
+            "features": 39,
+            "permutations": 2,
+            "max_evaluations_per_record": 157,
+            "total_runtime_seconds": 1.2313375419999995,
+            "mean_runtime_per_record_seconds": 0.15391719274999993,
+            "rough_full_validation_runtime_seconds": 3540278.5947093708,
+            "rough_full_validation_runtime_days": 40.975446698025124,
+            "maximum_relative_additivity_error": 6.046118454563165e-08,
+            "output_values": "ocsvm_permutation_shap_values.csv",
+            "output_ranking": "ocsvm_feature_ranking.csv"
+        },
+        {
+            "model": "HNSW Approximate LOF",
+            "background_records": 20,
+            "explained_records": 8,
+            "features": 39,
+            "permutations": 2,
+            "max_evaluations_per_record": 157,
+            "total_runtime_seconds": 0.37371474999999954,
+            "mean_runtime_per_record_seconds": 0.04671434374999994,
+            "rough_full_validation_runtime_seconds": 1074485.4963190611,
+            "rough_full_validation_runtime_days": 12.436174725915059,
+            "maximum_relative_additivity_error": 1.8154452057425108e-14,
+            "output_values": "lof_permutation_shap_values.csv",
+            "output_ranking": "lof_feature_ranking.csv"
+        }
+    ],
+    "full_dataset_run_approved": false,
+    "note": "Benchmark only. Full validation processing must wait for runtime, numerical and explanation-stability review."
+}

@@ -1,0 +1,7 @@
+Model,Permutation_Comparison,Spearman_Rank_Correlation,Top_5_Overlap,Top_10_Overlap
+ocsvm,5_vs_10,0.9947368421052631,5,9
+ocsvm,10_vs_20,0.9995951417004049,5,10
+ocsvm,5_vs_20,0.995344129554656,5,9
+lof,5_vs_10,0.9524291497975709,5,8
+lof,10_vs_20,0.9633603238866398,5,8
+lof,5_vs_20,0.9649797570850203,5,9

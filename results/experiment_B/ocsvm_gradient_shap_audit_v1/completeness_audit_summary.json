@@ -1,0 +1,28 @@
+{
+    "model": "RFF-based Approximate One-Class SVM",
+    "method": "Monte Carlo Gradient SHAP",
+    "device": "mps",
+    "training_background_records": 769553,
+    "validation_records_audited": 23001190,
+    "finite_explanation_records": 23001190,
+    "all_explanations_finite": true,
+    "expected_anomaly_score": -0.011200126977899046,
+    "completeness": {
+        "mean_absolute_error": 0.17772046716410445,
+        "root_mean_squared_error": 0.7150580722636495,
+        "mean_absolute_model_difference": 0.026472486178758033,
+        "normalized_mean_absolute_error": 6.713402963515771,
+        "absolute_error_distribution": {
+            "mean": 0.17772046716410445,
+            "median": 0.14701630746489514,
+            "p90": 0.3758048178454586,
+            "p95": 0.4530195951913195,
+            "p99": 0.6117744834673156,
+            "maximum": 2424.9056863129194
+        }
+    },
+    "attack_categories_audited": 34,
+    "background_draws_per_record": 10,
+    "validation_sampling": false,
+    "interpretation": "Completeness error measures the difference between the model's anomaly score and the reconstructed score from the expected background output plus summed SHAP values. Gradient SHAP is an approximation, so exact completeness is not guaranteed."
+}

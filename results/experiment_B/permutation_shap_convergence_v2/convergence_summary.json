@@ -1,0 +1,130 @@
+{
+    "experiment": "B",
+    "method": "SHAP PermutationExplainer",
+    "shap_version": "0.48.0",
+    "features": 39,
+    "background_records": 50,
+    "validation_records": 102,
+    "attack_categories": 33,
+    "records_per_category": 3,
+    "permutation_settings": [
+        5,
+        10
+    ],
+    "models": [
+        {
+            "model": "OCSVM",
+            "permutations": 5,
+            "background_records": 50,
+            "explained_records": 102,
+            "features": 39,
+            "max_evaluations_per_record": 391,
+            "total_runtime_seconds": 5.276288667000001,
+            "mean_runtime_per_record_seconds": 0.05172832026470589,
+            "maximum_relative_additivity_error": 8.6851449084478e-07,
+            "top_10_features": [
+                "Number",
+                "ack_count",
+                "syn_count",
+                "syn_flag_number",
+                "Tot sum",
+                "HTTPS",
+                "ICMP",
+                "fin_count",
+                "Protocol Type",
+                "Header_Length"
+            ]
+        },
+        {
+            "model": "OCSVM",
+            "permutations": 10,
+            "background_records": 50,
+            "explained_records": 102,
+            "features": 39,
+            "max_evaluations_per_record": 781,
+            "total_runtime_seconds": 7.648413666999998,
+            "mean_runtime_per_record_seconds": 0.07498444771568626,
+            "maximum_relative_additivity_error": 8.626195936876311e-07,
+            "top_10_features": [
+                "Number",
+                "ack_count",
+                "syn_flag_number",
+                "syn_count",
+                "Tot sum",
+                "fin_count",
+                "ICMP",
+                "HTTPS",
+                "Protocol Type",
+                "TCP"
+            ]
+        },
+        {
+            "model": "LOF",
+            "permutations": 5,
+            "background_records": 50,
+            "explained_records": 102,
+            "features": 39,
+            "max_evaluations_per_record": 391,
+            "total_runtime_seconds": 27.414748749999998,
+            "mean_runtime_per_record_seconds": 0.2687720465686274,
+            "maximum_relative_additivity_error": 1.9575322653904366e-12,
+            "top_10_features": [
+                "Number",
+                "HTTPS",
+                "Header_Length",
+                "Tot sum",
+                "Rate",
+                "psh_flag_number",
+                "rst_count",
+                "Time_To_Live",
+                "UDP",
+                "ack_flag_number"
+            ]
+        },
+        {
+            "model": "LOF",
+            "permutations": 10,
+            "background_records": 50,
+            "explained_records": 102,
+            "features": 39,
+            "max_evaluations_per_record": 781,
+            "total_runtime_seconds": 53.870896292000005,
+            "mean_runtime_per_record_seconds": 0.5281460420784314,
+            "maximum_relative_additivity_error": 1.135190489246995e-10,
+            "top_10_features": [
+                "Number",
+                "Header_Length",
+                "Rate",
+                "IAT",
+                "ack_count",
+                "rst_count",
+                "Time_To_Live",
+                "TCP",
+                "HTTPS",
+                "Tot sum"
+            ]
+        }
+    ],
+    "ranking_stability": [
+        {
+            "Model": "OCSVM",
+            "Spearman_Rank_Correlation": 0.9955465587044534,
+            "Spearman_P_Value": 1.4748888825302475e-39,
+            "Top_5_Overlap": 5,
+            "Top_10_Overlap": 9,
+            "Top_5_Overlap_Percentage": 100.0,
+            "Top_10_Overlap_Percentage": 90.0
+        },
+        {
+            "Model": "LOF",
+            "Spearman_Rank_Correlation": 0.9168016194331984,
+            "Spearman_P_Value": 2.513873309447661e-16,
+            "Top_5_Overlap": 3,
+            "Top_10_Overlap": 7,
+            "Top_5_Overlap_Percentage": 60.0,
+            "Top_10_Overlap_Percentage": 70.0
+        }
+    ],
+    "full_validation_run_approved": false,
+    "note": "Convergence benchmark only. This benchmark does not establish stability across all validation records or background choices."
+}

@@ -1,0 +1,27 @@
+{
+  "model": "saved HNSW Approximate LOF",
+  "feature_count": 5,
+  "features": [
+    "Number",
+    "ack_count",
+    "Header_Length",
+    "syn_flag_number",
+    "Tot sum"
+  ],
+  "training_records": 769553,
+  "validation_records": 23001190,
+  "validation_benign_records": 163769,
+  "test_records": 23005957,
+  "neighbors": 20,
+  "target_validation_fpr": 0.01,
+  "epsilon_scenarios": {
+    "production_1e-12": 1e-12,
+    "positive_train_p0_1": 0.00014823675155639648,
+    "positive_train_p1": 0.00014829635620117188
+  },
+  "data_derived_floor_rule": "0.1st and 1st percentiles of positive training mean reachability",
+  "zero_training_k_distances": 275689,
+  "training_rows_below_production_epsilon": 275622,
+  "records_sampled": false,
+  "models_retrained": false
+}

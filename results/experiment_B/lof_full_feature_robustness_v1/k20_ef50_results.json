@@ -1,0 +1,191 @@
+{
+  "Accuracy": 0.9743280403418992,
+  "F1_Score": 0.9869029130932904,
+  "FN": 589088,
+  "FP": 1520,
+  "K": 20,
+  "Precision": 0.9999316961990732,
+  "Recall": 0.9742092846015041,
+  "TN": 163349,
+  "TP": 22252000,
+  "Target_Validation_FPR": 0.01,
+  "Test_FPR": 0.009219440889433429,
+  "Test_Records": 23005957,
+  "Test_Seconds_including_metrics": 153.02929625000002,
+  "Threshold": 29.104238510131836,
+  "Total_Configuration_Seconds": 313.51705020900005,
+  "Training_Density_Seconds": 15.516209582999977,
+  "Training_Density_Source": "recomputed from saved HNSW index",
+  "Validation_Benign_Records": 163769,
+  "Validation_FPR": 0.010001892910135618,
+  "Validation_Records": 23001190,
+  "Validation_Seconds": 143.49078887500002,
+  "category_recall": {
+    "Backdoor_Malware": {
+      "attacks": 1614,
+      "detected": 22,
+      "recall": 0.013630731102850062
+    },
+    "BrowserHijacking": {
+      "attacks": 2925,
+      "detected": 128,
+      "recall": 0.04376068376068376
+    },
+    "CommandInjection": {
+      "attacks": 2646,
+      "detected": 100,
+      "recall": 0.03779289493575208
+    },
+    "DDoS-ACK_Fragmentation": {
+      "attacks": 142444,
+      "detected": 142365,
+      "recall": 0.9994453960854792
+    },
+    "DDoS-HTTP_Flood": {
+      "attacks": 14371,
+      "detected": 14364,
+      "recall": 0.9995129079396006
+    },
+    "DDoS-ICMP_Flood": {
+      "attacks": 3600407,
+      "detected": 3599661,
+      "recall": 0.9997928012027529
+    },
+    "DDoS-ICMP_Fragmentation": {
+      "attacks": 227037,
+      "detected": 226499,
+      "recall": 0.9976303421909204
+    },
+    "DDoS-PSHACK_FLOOD": {
+      "attacks": 2048352,
+      "detected": 2048206,
+      "recall": 0.999928723188202
+    },
+    "DDoS-RSTFINFLOOD": {
+      "attacks": 2022162,
+      "detected": 2022085,
+      "recall": 0.9999619219429502
+    },
+    "DDoS-SYN_Flood": {
+      "attacks": 2029441,
+      "detected": 2028905,
+      "recall": 0.9997358878627168
+    },
+    "DDoS-SlowLoris": {
+      "attacks": 11699,
+      "detected": 11695,
+      "recall": 0.9996580904350799
+    },
+    "DDoS-SynonymousIP_Flood": {
+      "attacks": 1799643,
+      "detected": 1799151,
+      "recall": 0.9997266124448015
+    },
+    "DDoS-TCP_Flood": {
+      "attacks": 2248826,
+      "detected": 2248726,
+      "recall": 0.9999555323533257
+    },
+    "DDoS-UDP_Flood": {
+      "attacks": 2707349,
+      "detected": 2707174,
+      "recall": 0.9999353611226333
+    },
+    "DDoS-UDP_Fragmentation": {
+      "attacks": 143291,
+      "detected": 143177,
+      "recall": 0.9992044161880369
+    },
+    "DNS_Spoofing": {
+      "attacks": 89259,
+      "detected": 1446,
+      "recall": 0.01620004705407858
+    },
+    "DictionaryBruteForce": {
+      "attacks": 6609,
+      "detected": 46,
+      "recall": 0.006960205779996974
+    },
+    "DoS-HTTP_Flood": {
+      "attacks": 35960,
+      "detected": 35926,
+      "recall": 0.9990545050055617
+    },
+    "DoS-SYN_Flood": {
+      "attacks": 1014898,
+      "detected": 1014652,
+      "recall": 0.9997576111096879
+    },
+    "DoS-TCP_Flood": {
+      "attacks": 1335696,
+      "detected": 1335625,
+      "recall": 0.9999468441920916
+    },
+    "DoS-UDP_Flood": {
+      "attacks": 1534783,
+      "detected": 1534677,
+      "recall": 0.9999309348618013
+    },
+    "MITM-ArpSpoofing": {
+      "attacks": 153617,
+      "detected": 7421,
+      "recall": 0.04830845544438441
+    },
+    "Mirai-greeth_flood": {
+      "attacks": 496220,
+      "detected": 496066,
+      "recall": 0.9996896537825964
+    },
+    "Mirai-greip_flood": {
+      "attacks": 375857,
+      "detected": 375734,
+      "recall": 0.9996727478801778
+    },
+    "Mirai-udpplain": {
+      "attacks": 445110,
+      "detected": 444924,
+      "recall": 0.9995821257666644
+    },
+    "Recon-HostDiscovery": {
+      "attacks": 67220,
+      "detected": 3342,
+      "recall": 0.04971734602796787
+    },
+    "Recon-OSScan": {
+      "attacks": 49362,
+      "detected": 3697,
+      "recall": 0.07489566873303351
+    },
+    "Recon-PingSweep": {
+      "attacks": 1157,
+      "detected": 8,
+      "recall": 0.006914433880726016
+    },
+    "Recon-PortScan": {
+      "attacks": 41112,
+      "detected": 4354,
+      "recall": 0.10590581825257832
+    },
+    "SqlInjection": {
+      "attacks": 2623,
+      "detected": 8,
+      "recall": 0.0030499428135722455
+    },
+    "Uploading_Attack": {
+      "attacks": 638,
+      "detected": 15,
+      "recall": 0.023510971786833857
+    },
+    "VulnerabilityScan": {
+      "attacks": 186797,
+      "detected": 1738,
+      "recall": 0.009304217947825714
+    },
+    "XSS": {
+      "attacks": 1963,
+      "detected": 63,
+      "recall": 0.032093734080489045
+    }
+  },
+  "ef_search": 50
+}
